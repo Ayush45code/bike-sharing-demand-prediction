@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Downloaded archive (hour.csv itself is small and can stay in the repo)
+data/*.zip
+outputs/best_model.joblib
